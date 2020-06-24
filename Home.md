@@ -3,19 +3,25 @@
 
 ***
 
-UNITY專案 <BR>
+# UNITY專案
+
+使用Unity2019.1製作
+
 [東方書庫防衛M](https://github.com/0pin0/ThLib/wiki) <BR>
 推幣機 <BR>
 
 ***
 
-AI2專案 <BR>
-語音計步器
-選項算術
-語音亮度計
-TestAI2功能
-姿勢健身
-彈奏DIY
+# AI2專案
+
+使用AppInventor2製作
+
+語音計步器 <BR>
+選項算術 <BR>
+語音亮度計 <BR>
+TestAI2功能 <BR>
+姿勢健身 <BR>
+彈奏DIY <BR>
 
 ***
 # END
