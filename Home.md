@@ -16,7 +16,7 @@
 
 使用AppInventor2製作
 
-語音計步器 <BR>
+[語音計步器](https://github.com/0pin0/AppInventor2Proj/wiki/Proj1Home) <BR>
 選項算術 <BR>
 語音亮度計 <BR>
 TestAI2功能 <BR>
