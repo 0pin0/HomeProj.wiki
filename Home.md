@@ -21,7 +21,7 @@
 語音亮度計 <BR>
 TestAI2功能 <BR>
 姿勢健身 <BR>
-彈奏DIY <BR>
+[彈奏DIY](https://github.com/0pin0/AppInventor2Proj/wiki/彈奏DIY_Home) <BR>
 
 ***
 # END
